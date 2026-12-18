@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/garvitagupta12/LeetCode_problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/garvitagupta12/LeetCode_problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/garvitagupta12/LeetCode_problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/garvitagupta12/LeetCode_problems/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3904-smallest-stable-index-ii) |
 ## Geometry
@@ -544,4 +547,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/garvitagupta12/LeetCode_problems/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/garvitagupta12/LeetCode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
